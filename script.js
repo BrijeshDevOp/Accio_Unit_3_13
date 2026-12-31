@@ -7,21 +7,34 @@ let arr = [
 ];
 
 function PrintDeveloperbyMap() {
-  //Write your code here , just console.log
+  arr.map((value)=>{
+    if(value.profession === "developer") console.log(value);
+  });
 }
 
 function PrintDeveloperbyForEach() {
-  //Write your code here , just console.log
+  arr.forEach((value)=>{
+    if(value.profession === "developer") console.log(value);
+  });
 }
 
 function addData() {
-  //Write your code here, just console.log
+  arr.push({ id: 4, name: "Mic", age: "19", profession: "Analyst" });
+  console.log(arr);
 }
 
 function removeAdmin() {
-  //Write your code here, just console.log
+  arr = arr.filter((value)=> value.profession !== "admin");
+  console.log(arr);
 }
 
 function concatenateArray() {
-  //Write your code here, just console.log
+  let arr2 = [
+  { id: 5, name: "Tim", age: "18", profession: "IT Support" },
+  { id: 6, name: "Bron", age: "20", profession: "Cloud Engineer" },
+  { id: 7, name: "Willy", age: "19", profession: "Infra" },
+ ];
+
+ let newArr = arr.concat(arr2);
+ console.log(newArr);
 }
